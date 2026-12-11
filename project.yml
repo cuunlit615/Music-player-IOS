@@ -26,9 +26,9 @@ targets:
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
     settings:
-      base:
+      base:S
         # ↓↓↓ 請改成你自己的唯一 Bundle ID（全小寫，例如 com.yourname.musicvolume）
-        PRODUCT_BUNDLE_IDENTIFIER: com.example.musicvolume
+        PRODUCT_BUNDLE_IDENTIFIER: com.Ted.musicvolumeS
         MARKETING_VERSION: "1.0"
         CURRENT_PROJECT_VERSION: "1"
         TARGETED_DEVICE_FAMILY: "1"
